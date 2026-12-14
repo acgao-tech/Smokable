@@ -1,0 +1,35 @@
+name: Report a bug
+description: Tell us what went wrong in Smokable.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report is public.** Remove personal details and serial numbers from screenshots.
+        Use [Smokable Support](https://smokable.app/support) for account questions and diagnostic logs.
+  - type: input
+    id: environment
+    attributes:
+      label: Device and software
+      description: Include your device, operating system, and Smokable version. For the web, give the browser and its version.
+    validations:
+      required: true
+  - type: input
+    id: grill
+    attributes:
+      label: Grill brand and model
+      description: Leave this blank if the problem does not involve a grill.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: List the steps that led to the problem, starting with the screen you opened.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead. Include the exact error message if you saw one.
+    validations:
+      required: true

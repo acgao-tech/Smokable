@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask the Smokable community
+    url: https://forum.acgao.com/forums/smokable
+    about: Ask a setup question or share a tip with other Smokable users.
+  - name: Get private support
+    url: https://smokable.app/support
+    about: Sign in to ask about your account or share diagnostic logs privately.
