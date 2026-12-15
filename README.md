@@ -1,4 +1,4 @@
-# Context
+# Smokable: Your integrated, intelligent smoking companion for iPhone, iPad, Apple TV, Mac and Web
 
 <img src="assets/smokable.webp" alt="Smokable app icon" width="96" align="right">
 
